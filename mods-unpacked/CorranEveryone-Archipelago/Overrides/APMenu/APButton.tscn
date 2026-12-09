@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://cfbop3pvqj6vo"]
+
+[ext_resource type="PackedScene" uid="uid://dmps2133q7cud" path="res://Scenes/UI/MyButton/MyButtonText.tscn" id="1_xcrw6"]
+
+[node name="APButton" type="Node2D"]
+
+[node name="APButton" parent="." instance=ExtResource("1_xcrw6")]
+unique_name_in_owner = true
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_right = 20.0
+offset_bottom = 18.0
+grow_vertical = 0
+string = "AP"
+color = Color(0.764706, 0.588235, 0.74902, 1)

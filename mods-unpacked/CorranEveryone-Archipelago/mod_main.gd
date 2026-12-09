@@ -1,8 +1,8 @@
 extends Node
 
 
-const CORRANEVERYONE_ARCHIPELAGO_DIR := "GodotModding-ExampleMod"
-const CORRANEVERYONE_ARCHIPELAGO_LOG_NAME := "GodotModding-ExampleMod:Main"
+const CORRANEVERYONE_ARCHIPELAGO_DIR := "CorranEveryone-Archipelago"
+const CORRANEVERYONE_ARCHIPELAGO_LOG_NAME := "CorranEveryone-Archipelago:Main"
 
 var mod_dir_path := ""
 var extensions_dir_path := ""
@@ -18,13 +18,12 @@ func _init() -> void:
 
 
 func install_script_extensions() -> void:
-	extensions_dir_path = mod_dir_path.path_join("extensions")
-	# ModLoaderMod.install_script_extension(extensions_dir_path.path_join(...))
+	ModLoaderMod.install_script_extension('res://mods-unpacked/CorranEveryone-Archipelago/extensions/Scripts/Initializer.gd')
 
 
 func add_translations() -> void:
 	translations_dir_path = mod_dir_path.path_join("translations")
-	# ModLoaderMod.add_translation(translations_dir_path.path_join(...))
+	# ModLoaderMod.add_translation(translations_dir_path.path_join(""))
 
 
 func _ready() -> void:
