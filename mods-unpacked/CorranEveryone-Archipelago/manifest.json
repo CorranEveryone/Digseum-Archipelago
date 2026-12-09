@@ -3,7 +3,7 @@
 	"namespace": "CorranEveryone",
 	"version_number": "0.0.1",
 	"description": "Archipelago Mod for Digseum",
-	"website_url": "https://github.com/CorranEveryone/digseum-ap",
+	"website_url": "https://github.com/CorranEveryone/digseum-archipelago",
 	"dependencies": [],
 	"extra": {
 		"godot": {
